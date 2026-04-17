@@ -1,0 +1,67 @@
+{
+    "name": "oz-migrate",
+    "version": "0.2.1",
+    "description": "Easily track migrations",
+    "main": "dist/bundle.js",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git@github.com:pooltogether/oz-migrate.git"
+    },
+    "author": {
+        "name": "Brendan Asselstine brendan@pooltogether.us"
+    },
+    "scripts": {
+        "test": "jest",
+        "dist": "rollup -c rollup.config.js",
+        "watch": "rollup -w -c rollup.config.js",
+        "coverage": "jest --coverage --coverageReporters html",
+        "test-watch": "jest --watchAll"
+    },
+    "peerDependencies": {},
+    "devDependencies": {
+        "@types/jest": "^24.0.23",
+        "@types/node": "^12.12.12",
+        "jest": "^24.9.0",
+        "rimraf": "^3.0.0",
+        "rollup": "^1.27.5",
+        "rollup-plugin-typescript": "^1.0.1",
+        "ts-jest": "^24.2.0",
+        "tslib": "^1.10.0",
+        "typescript": "^3.7.2"
+    },
+    "dependencies": {
+        "mkdirp-promise": "^5.0.1"
+    },
+    "_id": "oz-migrate@0.2.1",
+    "dist": {
+        "shasum": "571547e122ccc018a2a19bcd46310a965cbc4ffc",
+        "integrity": "sha512-p3OlQokg7oTV8Voctj5GYyIEfLvbiVNeFDprpttZOXYpSKeJ+Qgj91QT9PiXmM2+RZCUxxPouKgPxvOla6ooxQ==",
+        "tarball": "https://registry.npmjs.org/oz-migrate/-/oz-migrate-0.2.1.tgz",
+        "fileCount": 15,
+        "unpackedSize": 15298,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJd3IhQCRA9TVsSAnZWagAAZC8P/RL1R+hF8dAba3wWy2+O\nMjhYt4TgY3L8GlBVbkwgk4BA9X7ZPMg7xruJkCJJSoLzpycLsoGZooOQFKX/\n2r4Y9p9CLM2doSWgG7By/bdQIbeAyXHCD7Q+OD8MWOnGDdM1oaVG8XaDU2oE\ngArIH23Aydv8sYvnTeZgydAdVbdsL3rCepUjPeAnhp9zy62UTwmnPvLY0uiY\njkRzvSkNM/tu3/OWgbQ6U2B0Q6YVolVwtevMf3WEA9490TPMdjMUhZA/Llcj\nyTrJYuGkyVG5Iwdp5n/aXxrNr/wMC1OujvMS0RHbzuloWgxSG6Du+9v3yk99\nOSZHn7VoiVymLkhznKvP9MD7g4qXs5TIVnlp/GdIySZ1tVW4WuIB1wfydD70\niXrgfLAEwVMC3FtT0FFEcikZ05MkzKjl3Wa1pfQ5aWhyLS6kLC5uAEKCmAhC\n85z41Vg2CPhwq1Zc5SJuLhREP4z+38qHtfZA1GLVOF8LDReLpQ3AWFjob8om\nCS5b3jN9pfQR+wuL+guGVhP80WrxSOmg5D3rYWP6QZycNQAVsayiRnGYDfPs\naqJrGUYwDTGJPQuuvRK5kfAF9fYAbYmiaAj7H1cEHynbSPB4aVGyiUVo4SSS\nzJow7UCMd09A0eEG6VxwtD8VypHlUkHIO+85xGjatr7KZ/6NAOMecrnQBaw7\nMqPv\r\n=5/Ba\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDE3xTJvIO8QC5idvIIIMjV8fkGTGYTcFqt9NlyElWL0AiEAwo3reRv6IOJjNOwHnagZUxNy1x5m2XYOPoB1w4UE3jU="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "asselstine",
+            "email": "mail.asselstine@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "asselstine",
+        "email": "mail.asselstine@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/oz-migrate_0.2.1_1574733904199_0.1819915085242596"
+    },
+    "_hasShrinkwrap": false
+}
